@@ -1,0 +1,92 @@
+
+name: scan_project
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  material_ui: ^1.1.0
+  cupertino_icons: ^1.0.8
+  google_fonts: ^9.0.0
+  flutter_native_splash: ^2.4.8
+  easy_localization: ^3.0.8
+  shared_preferences: ^2.5.6
+  flutter_bloc: ^9.1.4
+  cunning_document_scanner: ^3.1.0
+  image_picker: ^1.2.4
+  file_picker: ^13.6.3
+  dio: ^5.11.1
+  flutter_secure_storage: ^11.2.0
+  intl: ^0.20.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+
+# App Launcher Icon
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/image/icon.png"
+  remove_alpha_ios: true
+# Android Adaptive Icon
+  adaptive_icon_background: "#ffffff"
+  adaptive_icon_foreground: "assets/image/icon.png"
+# Flutter Assets
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/image/
+    - assets/translations/
+
+# Native Splash Screen
+flutter_native_splash:
+  # Light
+  color: "#FFFFFF"
+  image: assets/image/splash_logo.png
+  branding: assets/image/branding.png
+
+  # Dark
+  color_dark: "#111111"
+  image_dark: assets/image/splash_logo.png
+  branding_dark: assets/image/branding_dark.png
+
+  # Branding position
+  branding_mode: bottom
+  branding_bottom_padding: 24
+
+  # General
+  fullscreen: true
+
+  # Platforms
+  android: true
+  ios: true
+  web: true
+
+  # Image alignment
+  android_gravity: center
+  ios_content_mode: center
+  web_image_mode: center
+
+  # Android 12+
+  android_12:
+    color: "#FFFFFF"
+    color_dark: "#111111"
+    image: assets/image/splash_logo.png
+    image_dark: assets/image/splash_logo.png
+    icon_background_color: "#FFFFFF"
+    icon_background_color_dark: "#111111"
+    branding: assets/image/branding.png
+    branding_dark: assets/image/branding_dark.png

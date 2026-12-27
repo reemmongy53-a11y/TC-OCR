@@ -1,0 +1,26 @@
+flutter_native_splash:
+  # ===== Light =====
+  color: "#FFFFFF"
+  image: assets/image/splash_logo.png
+  branding: assets/image/branding.png
+
+  # ===== Dark =====
+  color_dark: "#111111"
+  image_dark: assets/image/splash_logo.png
+  branding_dark: assets/image/branding_dark.png
+
+  # ===== Branding position =====
+  branding_mode: bottom
+  branding_bottom_padding: 24
+
+  # ===== General =====
+  fullscreen: true
+  android_gravity: center
+  ios_content_mode: center
+
+  # ===== Android 12+ (بيتجاهل الإعدادات اللي فوق) =====
+  android_12:
+    color: "#FFFFFF"
+    color_dark: "#111111"
+    image: assets/image/splash_logo.png
+    # image_dark: assets/image/splash_logo.png   # فعّلها لو عندك نسخة دارك من اللوجو
